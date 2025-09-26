@@ -1,0 +1,5 @@
+model,best_params,mean_cv_accuracy
+logreg,"{""clf__C"": 0.5, ""clf__penalty"": ""l2"", ""clf__solver"": ""lbfgs""}",0.7882313741170198
+tree,"{""clf__max_depth"": 3, ""clf__min_samples_leaf"": 1, ""clf__min_samples_split"": 2}",0.7443022790883647
+rf,"{""clf__max_depth"": 5, ""clf__min_samples_leaf"": 1, ""clf__n_estimators"": 400}",0.7817539650806344
+svm,"{""clf__C"": 5.0, ""clf__gamma"": 0.001}",0.7850059976009596
